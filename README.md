@@ -20,8 +20,8 @@ Each project is self-contained and ends with evidence: a write-up, screenshots, 
 |---|---|---|---|
 | 1 | [Home SOC Lab Build](projects/project-1-home-soc-lab-build/README.md) | Network design, dual-adapter isolation, static addressing, golden snapshots | ✅ Complete |
 | 2 | [Windows Logging Baseline with Sysmon](projects/project-2-sysmon-baseline/README.md) | Sysmon (SwiftOnSecurity config), audit policy, documented "normal" baseline, Event ID / Logon Type / SubStatus reference | ✅ Complete |
-| 3 | Wazuh SIEM Setup + Detection | Forwarding Windows/Sysmon logs into a SIEM and building first alerts | 🔄 Next |
-| 4 | AI-Assisted Alert Triage | Using AI to speed up triage of SIEM alerts | Planned |
+| 3 | [Wazuh SIEM Setup + Detection](projects/project-3-wazuh-detection/README.md) | Wazuh server and Windows agent, Sysmon logs in the SIEM, tested discovery (T1087) and failed logon (4625) alerts | ✅ Complete |
+| 4 | AI-Assisted Alert Triage | Using AI to speed up triage of SIEM alerts | 🔄 Next |
 | 5 | Brute-Force Detection | Detecting password attacks from 4625 patterns | Planned |
 | 6 | Manual Log Forensics | Reconstructing an incident timeline from raw logs | Planned |
 | 7 | AI-Assisted Log Triage at Scale | Triage of large log sets with AI support | Planned |
